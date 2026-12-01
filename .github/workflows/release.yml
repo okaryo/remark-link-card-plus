@@ -17,7 +17,7 @@ jobs:
       - name: Set up pnpm and Node.js
         uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
         with:
-          runtime: node@26.13.1
+          runtime: node@26.14.0
           cache: true
           require-lockfile: true
       - name: build
@@ -30,6 +30,6 @@ jobs:
     needs: publish
     steps:
       - name: Generate release note
-        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           generate_release_notes: true
