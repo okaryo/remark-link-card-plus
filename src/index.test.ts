@@ -368,7 +368,7 @@ https://example.com/path
       );
     });
 
-    test("title and description are sanitized", async () => {
+    test("title and description are escaped so that HTML in them is not rendered", async () => {
       // biome-ignore lint/suspicious/noExplicitAny: for open-graph-scraper mock
       const mockedClient = vi.mocked(client as any);
       mockedClient.mockResolvedValueOnce({
@@ -390,8 +390,8 @@ https://example.com/path
   <a href="https://example.com/" target="_blank" rel="noreferrer noopener" class="remark-link-card-plus__card">
     <div class="remark-link-card-plus__main">
       <div class="remark-link-card-plus__content">
-        <div class="remark-link-card-plus__title">evil title</div>
-        <div class="remark-link-card-plus__description">evil description</div>
+        <div class="remark-link-card-plus__title">evil title&lt;script&gt;alert(1)&lt;/script&gt;</div>
+        <div class="remark-link-card-plus__description">evil description&lt;script&gt;alert(1)&lt;/script&gt;</div>
       </div>
       <div class="remark-link-card-plus__meta">
         <img src="https://www.google.com/s2/favicons?domain=example.com" class="remark-link-card-plus__favicon" width="14" height="14" alt="">
@@ -403,6 +403,46 @@ https://example.com/path
 `;
       expect(removeLineLeadingSpaces(value.toString())).toBe(
         removeLineLeadingSpaces(expected),
+      );
+    });
+
+    test("Keeps tag-like text in title and description", async () => {
+      // biome-ignore lint/suspicious/noExplicitAny: for open-graph-scraper mock
+      const mockedClient = vi.mocked(client as any);
+      mockedClient.mockResolvedValueOnce({
+        error: false,
+        result: {
+          ogTitle: "<dialog> HTML dialog element",
+          ogDescription: "The <dialog> HTML element & Array<string>",
+        },
+      });
+
+      const { value } = await processor.process("https://example.com");
+      expect(value).toContain(
+        '<div class="remark-link-card-plus__title">&lt;dialog&gt; HTML dialog element</div>',
+      );
+      expect(value).toContain(
+        '<div class="remark-link-card-plus__description">The &lt;dialog&gt; HTML element &amp; Array&lt;string&gt;</div>',
+      );
+    });
+
+    test("Preserves literal HTML entities and formatting tags as text", async () => {
+      // biome-ignore lint/suspicious/noExplicitAny: for open-graph-scraper mock
+      const mockedClient = vi.mocked(client as any);
+      mockedClient.mockResolvedValueOnce({
+        error: false,
+        result: {
+          ogTitle: "Q&amp;A about &lt;dialog&gt;",
+          ogDescription: "Q&A <b>bold</b> &copy;",
+        },
+      });
+
+      const { value } = await processor.process("https://example.com");
+      expect(value).toContain(
+        '<div class="remark-link-card-plus__title">Q&amp;amp;A about &amp;lt;dialog&amp;gt;</div>',
+      );
+      expect(value).toContain(
+        '<div class="remark-link-card-plus__description">Q&amp;A &lt;b&gt;bold&lt;/b&gt; &amp;copy;</div>',
       );
     });
 
