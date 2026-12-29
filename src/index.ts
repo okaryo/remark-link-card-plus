@@ -356,6 +356,13 @@ const className = (value: string) => {
   return `${prefix}__${value}`;
 };
 
+const escapeText = (text: string) => {
+  return text
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+};
+
 const createLinkCardNode = (data: LinkCardData, options: Options): Html => {
   const { title, description, faviconUrl, ogImageUrl, displayUrl, url } = data;
   const isThumbnailLeft = options.thumbnailPosition === "left";
@@ -370,8 +377,8 @@ const createLinkCardNode = (data: LinkCardData, options: Options): Html => {
   const mainContent = `
 <div class="${className("main")}">
   <div class="${className("content")}">
-    <div class="${className("title")}">${sanitizeHtml(title)}</div>
-    <div class="${className("description")}">${sanitizeHtml(description)}</div>
+    <div class="${className("title")}">${escapeText(title)}</div>
+    <div class="${className("description")}">${escapeText(description)}</div>
   </div>
   <div class="${className("meta")}">
     ${faviconUrl ? `<img src="${faviconUrl}" class="${className("favicon")}" width="14" height="14" alt="">` : ""}
