@@ -189,14 +189,14 @@ importers:
         specifier: ^4.0.4
         version: 4.0.4
       file-type:
-        specifier: ^22.3.0
-        version: 22.3.0
+        specifier: ^22.4.0
+        version: 22.4.0
       open-graph-scraper:
-        specifier: ^6.14.0
+        specifier: ^6.14.1
         version: 6.14.1
       sanitize-html:
-        specifier: ^2.18.2
-        version: 2.18.2
+        specifier: ^2.19.0
+        version: 2.19.0
       unified:
         specifier: ^11.0.5
         version: 11.0.5
@@ -218,7 +218,7 @@ importers:
         version: 2.16.2
       msw:
         specifier: ^3.0.11
-        version: 3.0.13(@types/node@26.6.12)(graphql@16.14.2)(typescript@7.0.2)(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0))
+        version: 3.0.13(@types/node@26.6.12)(typescript@7.0.2)(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0))
       remark:
         specifier: ^15.0.1
         version: 15.0.1
@@ -227,7 +227,7 @@ importers:
         version: 7.0.2
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@types/node@26.6.12)(msw@3.0.13(@types/node@26.6.12)(graphql@16.14.2)(typescript@7.0.2)(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)))(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0))
+        version: 5.1.2(@types/node@26.6.12)(msw@3.0.13(@types/node@26.6.12)(typescript@7.0.2)(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)))(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0))
 
   example:
     dependencies:
@@ -1151,6 +1151,9 @@ packages:
   '@tokenizer/token@0.3.0':
     resolution: {integrity: sha512-OvjF+z51L3ov0OyAU0duzsYuvO01PH7x4t6DJx+guahgTnBHkhJdG7soQeTSFLWN3efnHyibZ4Z8l2EuWwJN3A==}
 
+  '@tokenizer/token@1.0.0':
+    resolution: {integrity: sha512-Tjk9lFJpKHumVDx+AnOG4JZcdIiD2gbuJxDxaaS+5RJc3uM7vlxrH8UxTMehO1wg6JARkcohRqaECQ3vyw39gw==}
+
   '@tybys/wasm-util@0.10.3':
     resolution: {integrity: sha512-F3fo1MYrRJYL3zER0OUOmkutjr1Vp23m7OsSgp7nq4SP6OqX6C/56XFIPAl5bt3zaBRjmW7SGz3u/6LwFpYcOg==}
 
@@ -1630,8 +1633,8 @@ packages:
       picomatch:
         optional: true
 
-  file-type@22.3.0:
-    resolution: {integrity: sha512-PrPedgnnWl5bWz3JHgar0QSzRvzeyFh7dZ9JpYOgcPZu4KALS9zw4MMa6qXRYyjeBsAlpaWB2boLuG991+0HIQ==}
+  file-type@22.4.0:
+    resolution: {integrity: sha512-4oLhG4uOjHQWnJIR5bIXVws8K123Cxh2+wynhWsUIwUhEbIepfMHKS0huZfJvFplD9Ur0AHVxSzE38dspus9Gg==}
     engines: {node: '>=22'}
 
   flattie@1.1.1:
@@ -1667,10 +1670,6 @@ packages:
 
   graceful-fs@4.2.11:
     resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
-
-  graphql@16.14.2:
-    resolution: {integrity: sha512-Chq1s4CY7jmh8gO2qvLIJyfCDIN+EHLFW/9iShnp1z8FjBQMoodWP1kDC36VAMXXIvAjj4ARa7ntfAV2BrjsbA==}
-    engines: {node: ^12.22.0 || ^14.16.0 || ^16.0.0 || >=17.0.0}
 
   h3@1.15.11:
     resolution: {integrity: sha512-L3THSe2MPeBwgIZVSH5zLdBBU90TOxarvhK9d04IDY2AmVS8j2Jz2LIWtwsGOU3lu2I5jCN7FNvVfY2+XyF+mg==}
@@ -1765,8 +1764,8 @@ packages:
   jsonc-parser@3.3.1:
     resolution: {integrity: sha512-HUgH65KyejrUFPvHFPbqOY0rsFip3Bo5wb4ngvdi1EpCYWUQDC5V+Y7mZws+DLkr4M//zQJoanu1SP+87Dv1oQ==}
 
-  launder@1.7.2:
-    resolution: {integrity: sha512-DLg3HPnHUfBi5/MxMLmJD12dmlMpFEC2HgMW6vkZ/9JR0RU00kXoRGvDxAvFmdO0o610OA77i4FgNTLucmhDVg==}
+  launder@1.7.3:
+    resolution: {integrity: sha512-kE4KCI7mOKfeDxgKVX6UqQPvl23sh2cUNiLi6L/9pmUvYn7TzyjahFfzcVWKhasGk/qU93fXmUZCU0Bg3kYYWw==}
 
   lightningcss-android-arm64@1.32.0:
     resolution: {integrity: sha512-YK7/ClTt4kAK0vo6w3X+Pnm0D2cf2vPHbhOXdoNti1Ga0al1P4TBZhwjATvjNwLEBCnKvjJc2jQgHXH0NEwlAg==}
@@ -2164,9 +2163,6 @@ packages:
   parse-latin@7.0.0:
     resolution: {integrity: sha512-mhHgobPPua5kZ98EF4HWiH167JWBfl4pvAIXXdbaVohtK7a6YBOy56kvhCqduqyo/f3yrHFWmqmiMg/BkBkYYQ==}
 
-  parse-srcset@1.0.2:
-    resolution: {integrity: sha512-/2qh0lav6CmI15FzA3i/2Bzk2zCgQhGMkvhOhKNcBVQ1ldgpbfiNTVslmooUmWJcADi1f1kIeynbDRVzNlfR6Q==}
-
   parse5-htmlparser2-tree-adapter@7.1.0:
     resolution: {integrity: sha512-ruw5xyKs6lrpo9x9rCZqZZnIUntICjQAd0Wsmp396Ul9lN/h+ifgVV1x1gZHi8euej6wTfpqX8j+BFQxF0NS/g==}
 
@@ -2280,8 +2276,8 @@ packages:
   safer-buffer@2.1.2:
     resolution: {integrity: sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==}
 
-  sanitize-html@2.18.2:
-    resolution: {integrity: sha512-LTQVNHBeKB5qIae9x2J2Fw68ORnES++8vzYaG7DFT8P4GVCJFeHffHnRUzf5Mrxfx+4GweIvMRqkBPHHodaVNg==}
+  sanitize-html@2.19.0:
+    resolution: {integrity: sha512-CUjy2wAlFkmPZ3R3oXDHBlKi6wRjvxnA8eb/uoU3Z78t3q+9MQfTS9EjcFZZ/J6ezHcP2ckGsngneYzCcwuh3Q==}
     engines: {node: '>=22.12.0'}
 
   satteri@0.9.5:
@@ -2352,8 +2348,8 @@ packages:
     resolution: {integrity: sha512-yDPMNjp4WyfYBkHnjIRLfca1i6KMyGCtsVgoKe/z1+6vukgaENdgGBZt+ZmKPc4gavvEZ5OgHfHdrazhgNyG7w==}
     engines: {node: '>=12'}
 
-  strtok3@10.7.0:
-    resolution: {integrity: sha512-iAqrCpp7UXD2FZiHWhLXqdJ6CmNeVzRkkHAyyhhKMVtbVm2KtPX3D/bJNonvtcyLTHS4rwqP2pz9fsjK1K4z0Q==}
+  strtok3@10.11.0:
+    resolution: {integrity: sha512-ptaGBJqEqycXA16kl4C/uJMfGQS/zfg0mMOmkBUUS4yFf8R5m98aZNkvStLS1EhF/B2bEHFLnxFuZGPo7PRVZQ==}
     engines: {node: '>=18'}
 
   svgo@4.0.2:
@@ -3405,12 +3401,14 @@ snapshots:
   '@tokenizer/inflate@0.6.0':
     dependencies:
       debug: 4.4.3
-      strtok3: 10.7.0
+      strtok3: 10.11.0
       token-types: 6.1.2
     transitivePeerDependencies:
       - supports-color
 
   '@tokenizer/token@0.3.0': {}
+
+  '@tokenizer/token@1.0.0': {}
 
   '@tybys/wasm-util@0.10.3':
     dependencies:
@@ -3524,14 +3522,14 @@ snapshots:
 
   '@ungap/structured-clone@1.3.3': {}
 
-  '@vitest/mocker@5.1.2(msw@3.0.13(@types/node@26.6.12)(graphql@16.14.2)(typescript@7.0.2)(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)))(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0))':
+  '@vitest/mocker@5.1.2(msw@3.0.13(@types/node@26.6.12)(typescript@7.0.2)(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)))(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      msw: 3.0.13(@types/node@26.6.12)(graphql@16.14.2)(typescript@7.0.2)(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0))
+      msw: 3.0.13(@types/node@26.6.12)(typescript@7.0.2)(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0))
       vite: 8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)
 
   '@vitest/spy@5.1.2': {}
@@ -3898,10 +3896,10 @@ snapshots:
     optionalDependencies:
       picomatch: 4.0.7
 
-  file-type@22.3.0:
+  file-type@22.4.0:
     dependencies:
       '@tokenizer/inflate': 0.6.0
-      strtok3: 10.7.0
+      strtok3: 10.11.0
       token-types: 6.1.2
       uint8array-extras: 1.6.0
     transitivePeerDependencies:
@@ -3931,9 +3929,6 @@ snapshots:
   github-slugger@2.0.0: {}
 
   graceful-fs@4.2.11: {}
-
-  graphql@16.14.2:
-    optional: true
 
   h3@1.15.11:
     dependencies:
@@ -4087,7 +4082,7 @@ snapshots:
 
   jsonc-parser@3.3.1: {}
 
-  launder@1.7.2:
+  launder@1.7.3:
     dependencies:
       dayjs: 1.11.23
 
@@ -4532,7 +4527,7 @@ snapshots:
 
   ms@2.1.3: {}
 
-  msw@3.0.13(@types/node@26.6.12)(graphql@16.14.2)(typescript@7.0.2)(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)):
+  msw@3.0.13(@types/node@26.6.12)(typescript@7.0.2)(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)):
     dependencies:
       '@inquirer/confirm': 6.4.2(@types/node@26.6.12)
       '@msw/url': 0.1.3
@@ -4547,7 +4542,6 @@ snapshots:
       until-async: 3.0.3
       yargs: 18.2.0
     optionalDependencies:
-      graphql: 16.14.2
       typescript: 7.0.2
       vite: 8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)
     transitivePeerDependencies:
@@ -4624,8 +4618,6 @@ snapshots:
       unist-util-modify-children: 4.0.0
       unist-util-visit-children: 3.0.0
       vfile: 6.0.3
-
-  parse-srcset@1.0.2: {}
 
   parse5-htmlparser2-tree-adapter@7.1.0:
     dependencies:
@@ -4795,13 +4787,12 @@ snapshots:
 
   safer-buffer@2.1.2: {}
 
-  sanitize-html@2.18.2:
+  sanitize-html@2.19.0:
     dependencies:
       escape-string-regexp: 4.0.0
       htmlparser2: 12.0.0
       is-plain-object: 5.1.0
-      launder: 1.7.2
-      parse-srcset: 1.0.2
+      launder: 1.7.3
       postcss: 8.5.31
 
   satteri@0.9.5:
@@ -4906,9 +4897,9 @@ snapshots:
     dependencies:
       ansi-regex: 6.5.0
 
-  strtok3@10.7.0:
+  strtok3@10.11.0:
     dependencies:
-      '@tokenizer/token': 0.3.0
+      '@tokenizer/token': 1.0.0
 
   svgo@4.0.2:
     dependencies:
@@ -5115,10 +5106,10 @@ snapshots:
     optionalDependencies:
       vite: 8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)
 
-  vitest@5.1.2(@types/node@26.6.12)(msw@3.0.13(@types/node@26.6.12)(graphql@16.14.2)(typescript@7.0.2)(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)))(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)):
+  vitest@5.1.2(@types/node@26.6.12)(msw@3.0.13(@types/node@26.6.12)(typescript@7.0.2)(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)))(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(msw@3.0.13(@types/node@26.6.12)(graphql@16.14.2)(typescript@7.0.2)(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)))(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0))
+      '@vitest/mocker': 5.1.2(msw@3.0.13(@types/node@26.6.12)(typescript@7.0.2)(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)))(vite@8.2.0(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
