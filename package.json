@@ -49,9 +49,9 @@
   },
   "dependencies": {
     "@types/mdast": "^4.0.4",
-    "file-type": "^22.3.0",
-    "open-graph-scraper": "^6.14.0",
-    "sanitize-html": "^2.18.2",
+    "file-type": "^22.4.0",
+    "open-graph-scraper": "^6.14.1",
+    "sanitize-html": "^2.19.0",
     "unified": "^11.0.5",
     "unist-util-visit": "^5.2.0"
   }
